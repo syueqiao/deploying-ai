@@ -9,6 +9,9 @@ import pandas as pd
 from dotenv import load_dotenv
 import ngrok
 import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from utils.logger import get_logger
 
